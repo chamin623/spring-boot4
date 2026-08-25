@@ -35,10 +35,3 @@ out/
 
 ### VS Code ###
 .vscode/
-
-# 다음 챕터 파일 숨김
-src/test/
-src/main/java/me/moonchamin/springbootdeveloper/nextChap/
-src/main/resources/templates/
-src/main/resources/application.yml
-src/main/resources/data.sql

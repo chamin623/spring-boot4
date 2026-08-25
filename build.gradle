@@ -25,4 +25,20 @@ dependencies {
     implementation 'org.springframework.boot:spring-boot-starter'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // chap3. db 테이블을 객체로 바꿔서 가져오기 위한 도구
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa' // 스프링 부트용 JPA
+    runtimeOnly 'com.h2database:h2' // 인메모리 데이터베이스
+    compileOnly 'org.projectlombok:lombok'  // 롬복
+    annotationProcessor 'org.projectlombok:lombok' //롬복
+
+    // chap4. 테스트 코드
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+
+    // chap5. jpa 메서드 사용
+    testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
 }
