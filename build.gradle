@@ -37,6 +37,9 @@ dependencies {
 
     // chap5. jpa 메서드 사용
     testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
+
+    // chap6. 테스트를 위해 H2 콘솔 활성화
+    implementation 'org.springframework.boot:spring-boot-h2console'
 }
 
 tasks.named('test') {

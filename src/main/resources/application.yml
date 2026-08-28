@@ -8,3 +8,11 @@ spring:
 
      # 테이블 생성 후에 data.sql 실행 (더미 삽입)
     defer-datasource-initialization: true
+
+  # chap6. H2 설정
+  datasource: # db 정보 추가 (콘솔에서 이 정보로 로그인)
+    url: jdbc:h2:mem:testdb
+    username: sa
+  h2:         # H2 콘솔(브라우저) 활성화
+    console:
+      enabled: true
